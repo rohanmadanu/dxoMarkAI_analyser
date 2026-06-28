@@ -176,25 +176,41 @@ The resulting DxOMARK-style Quality Score ranges from 0–100.
 #  Local Installation
 
 Clone the repository:
+
+```bash
 git clone https://github.com/Pranav080405/dxoMarkAI_analyser.git
 cd dxoMarkAI_analyser
-Install dependencies:
+```
+
+Install the required dependencies:
+
+```bash
 pip install -r requirements.txt
-Run the application:
+```
+
+Run the Streamlit application:
+
+```bash
 streamlit run app.py
+```
+
 ---
 
-#  Repository Structure
+# 📂 Repository Structure
+
+```text
 dxoMarkAI_analyser/
 │
 ├── app.py                   # Streamlit dashboard
-├── requirements.txt
-├── README.md
+├── requirements.txt         # Python dependencies
+├── README.md                # Project documentation
 │
 └── src/
     ├── __init__.py
     ├── classifier.py        # MobileNetV3 inference engine
-    └── metrics.py           # Image quality calculations
+    └── metrics.py           # Image quality metric calculations
+```
+
 ---
 
 #  Future Roadmap
